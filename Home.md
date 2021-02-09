@@ -12,4 +12,4 @@ Brindar una introducción a herramientas programáticas que permitan la interacc
 - [Audio en web](https://github.com/ccdtecno/Talleres2021-CC2/wiki/Audio-en-web)
 - [Efectos](https://github.com/ccdtecno/Talleres2021-CC2/wiki/Efectos)
 - [Síntesis](https://github.com/ccdtecno/Talleres2021-CC2/wiki/S%C3%ADntesis)
-- [Visualización](https://github.com/ccdtecno/Talleres2021-CC1/wiki/Repetici%C3%B3n)
+- [Visualización](https://github.com/ccdtecno/Talleres2021-CC2/wiki/Visualizaci%C3%B3n)
