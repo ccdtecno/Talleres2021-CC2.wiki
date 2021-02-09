@@ -9,7 +9,7 @@ Brindar una introducción a herramientas programáticas que permitan la interacc
 **Temario**
 
 
-- [Audio en web](https://github.com/ccdtecno/Talleres2021-CC1/wiki/%C2%BFQu%C3%A9-es-el-c%C3%B3digo-creativo%3F)
+- [Audio en web](https://github.com/ccdtecno/Talleres2021-CC2/wiki/Audio-en-web)
 - [Efectos](https://github.com/ccdtecno/Talleres2021-CC1/wiki/Animaci%C3%B3n)
 - [Sintesis](https://github.com/ccdtecno/Talleres2021-CC1/wiki/Interactividad-b%C3%A1sica)
 - [Visualización](https://github.com/ccdtecno/Talleres2021-CC1/wiki/Repetici%C3%B3n)
