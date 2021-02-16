@@ -23,11 +23,11 @@
 
 * loadSound
 
-* play y stop
+* play() y stop()
 
 * setVolume
 
-* slider
+* createSlider
 
 **Reto**
 
