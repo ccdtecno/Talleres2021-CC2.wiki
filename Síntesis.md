@@ -17,22 +17,18 @@
 
 440 HERTZ = 440 CICLOS/SECOND
 
-* Formas de onda: 
+** Formas de onda: **
 
 
 
-- Sinusoidal
+- Sinusoidal p5.SinOsc
 
-- Triangular 
+- Triangular  p5.TriOsc
 
-- Cuadrada y Pulso
+- Cuadrada y Pulso p5.SqrOsc
 
-- Diente de sierra
+- Diente de sierra p5.SawOsc
 
-p5.SinOsc
-p5.TriOsc
-p5.SqrOsc
-p5.SawOsc
 
 **Reto**
 
