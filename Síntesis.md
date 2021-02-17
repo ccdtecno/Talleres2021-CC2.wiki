@@ -7,6 +7,32 @@
 
 **Contenido**
 
+* Amplitud: Cambio de presión durante las compresiones y refacciones. En una onda, es la altura o volumen. 
+
+* Período:  
+
+* Frecuencia: Número de veces que un evento se repite por alguna unidad de tiempo. Velocidad a la que nuestras partículas en un medio vibran hacia adelante y hacia atrás en una unidad de tiempo. Esta unidad son los hertz.
+
+1 HERTZ = 1 CYCLE/ SECOND 
+
+440 HERTZ = 440 CICLOS/SECOND
+
+* Formas de onda: 
+
+
+
+- Sinusoidal
+
+- Triangular 
+
+- Cuadrada y Pulso
+
+- Diente de sierra
+
+p5.SinOsc
+p5.TriOsc
+p5.SqrOsc
+p5.SawOsc
 
 **Reto**
 
