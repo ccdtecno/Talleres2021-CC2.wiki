@@ -15,19 +15,21 @@
 
 1 HERTZ = 1 CYCLE/ SECOND 
 
-440 HERTZ = 440 CICLOS/SECOND
+440 HERTZ = 440 CICLOS/SECOND 
+
+* Frecuencia
 
 ** Formas de onda: **
 
 
 
-- Sinusoidal p5.SinOsc
+- Sine p5.SinOsc 
 
-- Triangular  p5.TriOsc
+- Triangle  p5.TriOsc
 
-- Cuadrada y Pulso p5.SqrOsc
+- Square p5.SqrOsc
 
-- Diente de sierra p5.SawOsc
+- Sawtooth p5.SawOsc
 
 
 **Reto**
