@@ -13,6 +13,8 @@
 
 * Filtros: lowpass, highpass, bandpass
 
+* Reverb   reverb = new p5.Reverb();
+
 
 **Reto**
 
