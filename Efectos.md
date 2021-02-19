@@ -9,7 +9,9 @@
 
 **Contenido**
 
+* pan() El rango puede posicionarse en un sistema estéreo entre Left (-1) y Right (1)
 
+* Filtros: lowpass, highpass, bandpass
 
 
 **Reto**
