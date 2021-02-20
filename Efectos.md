@@ -19,7 +19,7 @@
 
 * Distorsión -  disto = new p5.Distortion();   - process([amount=0.25], [oversample='none'])
 
-*Compresión - comp = new p5.Compressor(); - proceso (src, [ataque], [rodilla], [relación], [umbral], [liberación])
+* Compresión - comp = new p5.Compressor(); - proceso (src, [ataque], [rodilla], [relación], [umbral], [liberación])
 
 **Reto**
 
