@@ -13,7 +13,9 @@
 
 * Filtros: lowpass, highpass, bandpass
 
-* Reverb   reverb = new p5.Reverb();
+* Delay  - delay = new p5.Delay(); -  process(Signal, [delayTime], [feedback], [lowPass])
+
+* Reverb  - reverb = new p5.Reverb(); process(src, [seconds], [decayRate], [reverse])
 
 
 **Reto**
