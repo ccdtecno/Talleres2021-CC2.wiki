@@ -23,7 +23,7 @@
 
 **Reto**
 
-
+* Genera una onda y añade los diferentes efectos para crear diferentes resultados. 
 
 
 **Links**
