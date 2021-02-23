@@ -19,7 +19,7 @@
 
 * Cargar archivo
 
-* function preload()
+* function preload() 
 
 * loadSound
 
