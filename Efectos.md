@@ -13,13 +13,13 @@
 
 * Filtros: lowpass, highpass, bandpass
 
-* Delay  - delay = new p5.Delay(); -  process(Signal, [delayTime], [feedback], [lowPass])
+* Delay (señal, tiempo del delay, feedback)  
 
-* Reverb  - reverb = new p5.Reverb(); - process(src, [seconds], [decayRate], [reverse]) Este efecto permite la simulación de diferentes espacios físicos. Creando profundidad del sonido. 
+* Reverb  (fuente, segundos del reverb, tiempo de caída) Este efecto permite la simulación de diferentes espacios físicos. Creando profundidad del sonido. 
 
-* Distorsión -  disto = new p5.Distortion();   - process([amount=0.25], [oversample='none'])
+* Distorsión (Nivel de distorsión)
 
-* Compresión - comp = new p5.Compressor(); - proceso (src, [ataque], [rodilla], [relación], [umbral], [liberación])
+* Compresión 
 
 **Reto**
 
