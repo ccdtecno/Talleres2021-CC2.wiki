@@ -15,7 +15,7 @@
 
 * Delay  - delay = new p5.Delay(); -  process(Signal, [delayTime], [feedback], [lowPass])
 
-* Reverb  - reverb = new p5.Reverb(); - process(src, [seconds], [decayRate], [reverse])
+* Reverb  - reverb = new p5.Reverb(); - process(src, [seconds], [decayRate], [reverse]) Este efecto permite la simulación de diferentes espacios físicos. Creando profundidad del sonido. 
 
 * Distorsión -  disto = new p5.Distortion();   - process([amount=0.25], [oversample='none'])
 
