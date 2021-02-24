@@ -6,7 +6,6 @@
 **Contenido**
 
 * Entrada de micrófono
-* Visualización de archivo de audio
 * Amplitud - valor único
 * Visualización de amplitud de un archivo .mp3 
 * Integración de amplitud como parámetro en una forma
